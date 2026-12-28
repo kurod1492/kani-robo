@@ -26,9 +26,11 @@ full-width: true
 
 ### 講習会の申し込み
 
-講習会は、第4回大会に初めて出場する方(ロボットをお持ちでない方)向けです。以下の出場申し込みフォームからお申し込みください。
+講習会は、第4回大会に初めて出場する方(ロボットをお持ちでない方)向けです。
 
-[小学生部門 初出場の方 申し込みフォーム](https://forms.gle/REmzpwq3o6FycxqC9){:.btn .btn-info target="_blank" rel="noopener"}
+【エントリーを終了しました】初出場の方(ロボットをお持ちでない方)
+
+[小学生部門 初出場の方 申し込みフォーム](){:.btn .btn-info .disabled tabindex="-1" aria-disabled="true"}
 
 その他の部門の申し込みフォームは[トップページの「出場申し込み」]({{ '/' | relative_url }}#entry)をご覧ください。
 
